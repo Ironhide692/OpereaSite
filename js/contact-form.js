@@ -41,11 +41,11 @@
     showMessage("sending");
 
     try {
-      const response = await fetch("/", {
+      const response = await fetch(form.action, {
         method: "POST",
-        headers: { "Content-Type": "application/x-www-form-urlencoded" },
-        body: new URLSearchParams(new FormData(form)).toString()
-      });
+        headers: { "Accept": "application/json" },
+        body: new FormData(form)
+        });
       if (!response.ok) throw new Error("Server answered " + response.status);
       form.reset();
       showMessage("sent");

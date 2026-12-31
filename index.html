@@ -362,10 +362,9 @@
           This form works with Netlify Forms (no server code needed).
           Turn on "form detection" in Netlify once, then deploy again. See README.md.
         -->
-        <form class="contact-form" id="contact-form" name="contact" method="POST" action="/thank-you.html" data-netlify="true" netlify-honeypot="bot-field">
-          <input type="hidden" name="form-name" value="contact">
-          <!-- Spam trap: people never see this field, bots fill it in. -->
-          <p hidden><label>Leave this empty <input name="bot-field"></label></p>
+        <form class="contact-form" id="contact-form" method="POST" action="https://formspree.io/f/YOUR_FORM_ID">
+        <input type="hidden" name="_subject" value="New message from the website">
+        <p hidden><label>Leave this empty <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
 
           <!-- The label comes AFTER the input so CSS can float it. -->
           <div class="field">
@@ -389,7 +388,7 @@
   </main>
 
   <footer class="site-footer">
-    <p>© Esteban Rivas Basso · estebanrivasbasso.com</p>
+    <p>© 2027 Esteban Rivas Basso · estebanrivasbasso.com</p>
   </footer>
 
   <!-- ============ FULL-SCREEN PHOTO VIEWER (used by js/gallery.js) ============ -->
